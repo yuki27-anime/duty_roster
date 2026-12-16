@@ -1,0 +1,6 @@
+{
+  "name": "Duty Roster Management",
+  "description": "Digital duty roster, daily shift staffing analysis, automated monthly calculations including Sunday Off tracking, audit history, and PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
